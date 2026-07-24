@@ -13,6 +13,5 @@ public class LogicWorks implements ModInitializer {
 
         // Use Fabric to bootstrap the Common mod.
         Constants.LOG.info("LogicWorks Has Loaded as a Fabric mod, Happy Computing");
-        CommonClass.init();
     }
 }

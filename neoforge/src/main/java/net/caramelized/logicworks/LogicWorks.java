@@ -14,7 +14,5 @@ public class LogicWorks {
 
         // Use NeoForge to bootstrap the Common mod.
         Constants.LOG.info("LogicWorks Has Loaded as a Neoforge mod, Happy Computing");
-        CommonClass.init();
-
     }
 }
